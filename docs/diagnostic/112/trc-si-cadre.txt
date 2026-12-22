@@ -1,0 +1,12 @@
+PWR 0-50 asphalt on 3.32 s patinare max 0.2 km/h viteza 50
+PWR 0-50 asphalt soft 3.32 s patinare max 0.2 km/h viteza 50
+PWR 0-50 asphalt off 3.32 s patinare max 0.2 km/h viteza 50
+PWR 0-50 wetAsphalt on 4.02 s patinare max 7.6 km/h viteza 50
+PWR 0-50 wetAsphalt soft 4.02 s patinare max 7.5 km/h viteza 50
+PWR 0-50 wetAsphalt off 4.77 s patinare max 59.2 km/h viteza 50
+PWR 0-50 ice on 15.00 s patinare max 32.0 km/h viteza 27
+PWR 0-50 ice soft 15.00 s patinare max 32.1 km/h viteza 27
+PWR 0-50 ice off 15.00 s patinare max 353.8 km/h viteza 26
+30 cadre 62.326 10.283 56.38
+60 cadre 62.326 10.282 56.38
+120 cadre 62.327 10.284 56.44

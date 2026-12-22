@@ -1,0 +1,15 @@
+C on 20 | drept: b20 rot23 rev0.0 v4 | viraj .5s: b19 rot99 oprit v4 | viraj 1s: b20 rot60 oprit v4 | +W 1s: b19 rot164 oprit v4 | ud .7s: b19 rot104 oprit v4
+C on 30 | drept: b19 rot81 rev0.0 v5 | viraj .5s: b19 rot177 oprit v4 | viraj 1s: b19 rot142 oprit v4 | +W 1s: b19 rot214 oprit v6 | ud .7s: b19 rot168 oprit v5
+C on 50 | drept: b0 rot-0 rev0.0 v25 | viraj .5s: b3 rot19 rev0.2 v29 | viraj 1s: b6 rot42 rev0.2 v23 | +W 1s: b4 rot34 rev0.2 v33 | ud .7s: b4 rot21 rev0.2 v29
+C on 70 | drept: b0 rot0 rev0.0 v44 | viraj .5s: b1 rot10 rev0.1 v49 | viraj 1s: b2 rot21 rev0.1 v44 | +W 1s: b1 rot19 rev0.1 v51 | ud .7s: b1 rot11 rev0.0 v49
+C on 90 | drept: b0 rot-0 rev0.0 v63 | viraj .5s: b1 rot6 rev0.0 v68 | viraj 1s: b1 rot13 rev0.0 v63 | +W 1s: b1 rot12 rev0.0 v69 | ud .7s: b1 rot7 rev0.0 v68
+D on 20 | drept: b21 rot60 rev0.0 v4 | viraj .5s: b21 rot156 oprit v6 | viraj 1s: b22 rot120 oprit v4 | +W 1s: b21 rot225 oprit v8 | ud .7s: b21 rot151 oprit v5
+D on 30 | drept: b21 rot103 rev0.0 v7 | viraj .5s: b21 rot204 oprit v8 | viraj 1s: b21 rot189 oprit v6 | +W 1s: b19 rot163 rev1.0 v11 | ud .7s: b21 rot-88 oprit v7
+D on 50 | drept: b0 rot4 rev0.0 v26 | viraj .5s: b17 rot22 rev1.0 v23 | viraj 1s: b53 rot71 oprit v5 | +W 1s: b41 rot-22 oprit v9 | ud .7s: b41 rot18 rev2.3 v17
+D on 70 | drept: b0 rot0 rev0.0 v45 | viraj .5s: b22 rot15 rev1.4 v37 | viraj 1s: b116 rot172 oprit v4 | +W 1s: b68 rot151 oprit v5 | ud .7s: b180 rot185 oprit v6
+D on 90 | drept: b0 rot-0 rev0.0 v64 | viraj .5s: b25 rot9 rev1.7 v53 | viraj 1s: b180 rot168 oprit v6 | +W 1s: b107 rot163 oprit v3 | ud .7s: b180 rot167 oprit v14
+D off 20 | drept: b21 rot60 rev0.0 v4 | viraj .5s: b21 rot156 oprit v6 | viraj 1s: b22 rot120 oprit v4 | +W 1s: b21 rot225 oprit v8 | ud .7s: b21 rot151 oprit v5
+D off 30 | drept: b21 rot103 rev0.0 v7 | viraj .5s: b21 rot204 oprit v8 | viraj 1s: b21 rot189 oprit v6 | +W 1s: b13 rot112 rev0.8 v14 | ud .7s: b21 rot-88 oprit v7
+D off 50 | drept: b0 rot4 rev0.0 v26 | viraj .5s: b19 rot18 rev1.1 v24 | viraj 1s: b56 rot85 oprit v5 | +W 1s: b39 rot34 rev2.2 v17 | ud .7s: b49 rot56 oprit v10
+D off 70 | drept: b0 rot-0 rev0.0 v45 | viraj .5s: b27 rot16 rev2.5 v38 | viraj 1s: b156 rot186 oprit v4 | +W 1s: b151 rot200 oprit v4 | ud .7s: b180 rot204 oprit v15
+D off 90 | drept: b0 rot-0 rev0.0 v64 | viraj .5s: b180 rot-194 oprit v22 | viraj 1s: b180 rot185 oprit v13 | +W 1s: b180 rot175 oprit v7 | ud .7s: b180 rot197 oprit v32

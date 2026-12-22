@@ -1,0 +1,54 @@
+#devPanel{position:absolute;z-index:3;left:var(--m);top:194px;width:348px;max-width:92vw;max-height:calc(100vh - 226px);display:flex;flex-direction:column;background:#101b28f2;color:#e9eff4;border:1px solid #ffffff30;border-radius:17px;box-shadow:0 6px 24px #07141c40;font:14px/1.45 Arial;overflow:hidden}
+#devPanel.wide{width:460px}
+#devPanel[hidden],body:not(.testing) #devPanel{display:none}
+#devPanel .top{display:flex;gap:6px;padding:10px 12px 8px;align-items:center}
+#devPanel .scroll{overflow:auto;padding:4px 12px 14px;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#ffffff40 transparent}
+#devPanel button{height:auto;min-width:0;min-height:34px;padding:7px 11px;border-radius:10px;border:0;background:#273544;color:#e9eff4;font:600 13px/1.2 Arial;box-shadow:none;cursor:pointer}
+#devPanel button:hover{background:#33455a}
+#devPanel button[aria-pressed=true]{background:#ffca28;color:#142332}
+#devPanel button:disabled{opacity:.45;cursor:default}
+#devPanel button:focus-visible{outline:2px solid #ffca28;outline-offset:2px}
+#devPanel .level{flex:1}
+#devPanel .tabs{display:flex;flex-wrap:wrap;gap:4px;padding:0 12px 8px;border-bottom:1px solid #ffffff1f}
+#devPanel .tabs button{background:none;color:#a9b7c3;padding:6px 8px;min-height:30px}
+#devPanel .tabs button[aria-pressed=true]{background:#ffffff1a;color:#fff}
+#devPanel h3{margin:14px 0 6px;font:700 14px/1.3 Arial;color:#fff}
+#devPanel p{margin:6px 0;color:#b9c6d1}
+#devPanel .row{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+#devPanel .grow>button{flex:1}
+#devPanel select,#devPanel textarea,#devPanel input[type=number]{background:#1c2937;color:#e9eff4;border:1px solid #ffffff2b;border-radius:9px;padding:7px 8px;font:14px Arial;min-width:0}
+#devPanel select{flex:1}
+#devPanel textarea{width:100%;box-sizing:border-box;min-height:58px;resize:vertical}
+#devPanel input[type=range]{flex:1;min-width:0;accent-color:#ffca28}
+#devPanel ul{margin:6px 0;padding-left:18px;color:#dbe4eb}
+#devPanel li{margin:3px 0}
+#devPanel progress{width:100%;height:6px;accent-color:#ffca28}
+#devPanel .goal{display:grid;grid-template-columns:138px 1fr 30px;gap:8px;align-items:center;margin:5px 0;font-size:13px}
+#devPanel .goal i{position:relative;height:8px;border-radius:4px;background:#ffffff17}
+#devPanel .goal i b{position:absolute;inset:0 auto 0 0;border-radius:4px;background:#5fb5ff}
+#devPanel .goal i s{position:absolute;top:-3px;bottom:-3px;width:2px;background:#fff}
+#devPanel .goal output{text-align:right;font-variant-numeric:tabular-nums}
+#devPanel table{width:100%;border-collapse:collapse;font-size:12.500px;font-variant-numeric:tabular-nums}
+#devPanel td,#devPanel th{padding:3px 4px;border-bottom:1px solid #ffffff14;text-align:left;font-weight:400;overflow-wrap:anywhere}
+#devPanel th{color:#94a5b3}
+#devPanel td:not(:first-child),#devPanel th:not(:first-child){text-align:right}
+#devPanel canvas{display:block;width:100%;height:112px;background:#0b1219;border-radius:10px;margin:8px 0}
+#devPanel .aid{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid #ffffff14}
+#devPanel .aid small{text-transform:none;letter-spacing:0;color:#94a5b3;font-size:12px}
+#devPanel .aid[data-state=working] small{color:#ffb01f;font-weight:700}
+#devPanel .aid[data-state=ready] small{color:#7fd9a5}
+#devPanel .aid button{min-height:28px;padding:4px 9px}
+#devPanel .car{display:block;width:100%;height:250px;margin:4px 0}
+#devPanel .car text{font:600 11px Arial;fill:#b9c6d1;stroke:none;text-anchor:middle}
+#devPanel .car .body{fill:#1c2937;stroke:#ffffff40;stroke-width:1.5}
+#devPanel .car .tyre{fill:#0b1219;stroke:#8c9aa6;stroke-width:2}
+#devPanel .car .tyre[data-air="1"]{stroke-dasharray:4 4;opacity:.5}
+#devPanel .car .tyre[data-act=abs]{stroke:#ffb01f;stroke-width:4}
+#devPanel .car .tyre[data-act=trc]{stroke:#c77dff;stroke-width:4}
+#devPanel .car .tyre[data-act=vsc]{stroke:#ff5a48;stroke-width:4}
+#devPanel .car .load{fill:#5fb5ff;stroke:none}#devPanel .car .stop{fill:#ff5a48;stroke:none}#devPanel .car .pull{fill:#3fd884;stroke:none}
+#devPanel .keyline{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:#b9c6d1}
+#devPanel .keyline i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+#devPanel .param{display:grid;grid-template-columns:1fr 66px;gap:2px 8px;align-items:center;margin:8px 0;font-size:13px}
+#devPanel .param input[type=range]{grid-column:1/-1}
+@media(max-width:850px){#devPanel{top:190px;width:300px;max-height:46vh}#devPanel.wide{width:92vw}}

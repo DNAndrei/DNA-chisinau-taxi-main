@@ -1,0 +1,89 @@
+name: Verificări
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  teste:
+    name: Teste și verificări rapide
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Comparația cu baza PR-ului are nevoie de istoric, nu doar de ultimul commit.
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Teste automate
+        run: npm test
+      - name: Sintaxa modulelor și spații goale
+        run: npm run check
+      - name: Spații goale în PR
+        if: github.event_name == 'pull_request'
+        run: git diff --check ${{ github.event.pull_request.base.sha }} ${{ github.event.pull_request.head.sha }}
+
+  pornire:
+    name: Test de pornire în Chromium
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Instalează Playwright (fără a-l adăuga în proiect)
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Pornește jocul
+        run: npm run test:boot
+
+  sites:
+    name: Pachet Sites
+    needs: [teste, pornire]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Pregătește sursele și verifică buildul Worker
+        run: |
+          set -euo pipefail
+          mkdir release
+          git archive "$GITHUB_SHA" dist worker scripts/build-reports.mjs .openai/hosting.json | tar -x -C release
+          cd release
+          test ! -e dist/client && test ! -e dist/server && test ! -e dist/.openai
+          test -z "$(find . -type l -print -quit)"
+          test "$(node -p "require('./.openai/hosting.json').project_id")" = appgprj_6b1fde3b66dc8191a063bc74b6a287c5
+          find dist worker scripts/build-reports.mjs .openai/hosting.json -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum > SHA256SUMS
+          digest=$(sha256sum SHA256SUMS | cut -d' ' -f1)
+          echo "SITES_RELEASE $GITHUB_SHA $digest"
+          echo "### Sites · $GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
+          echo "Amprenta surselor · $digest" >> "$GITHUB_STEP_SUMMARY"
+          git -C .. ls-tree -r "$GITHUB_SHA" -- dist worker scripts/build-reports.mjs .openai/hosting.json
+          tar -czf "../sites-$GITHUB_SHA.tar.gz" dist worker scripts/build-reports.mjs .openai/hosting.json SHA256SUMS
+          node scripts/build-reports.mjs
+          node --input-type=module --check < dist/server/index.js
+          cmp dist/index.html dist/client/index.html
+          cmp worker/reports.mjs dist/server/index.js
+          node -e "require('node:assert/strict').deepEqual(require('./.openai/hosting.json'),require('./dist/.openai/hosting.json'))"
+          sha256sum -c --quiet SHA256SUMS
+      - name: Salvează pachetul verificat din main
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: sites-${{ github.sha }}
+          path: sites-${{ github.sha }}.tar.gz
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: true

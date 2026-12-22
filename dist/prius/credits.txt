@@ -1,0 +1,5 @@
+Prius Hybrid by Ian Chen / Open Robotics
+https://fuel.gazebosim.org/1.0/OpenRobotics/models/Prius%20Hybrid.zip
+Source listing https://fuel.gazebosim.org/1.0/OpenRobotics/models/Prius%20Hybrid
+CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/
+Converted Hybrid.obj to indexed Three.js geometry in metres. Exterior, windows and wheels retained. Textures converted to WebP. Yellow livery, taxi light, rear details and plate added for this game.

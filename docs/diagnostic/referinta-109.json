@@ -1,0 +1,1569 @@
+{
+ "about": "Referinta Build 109, stil Arcade, NORMAL, 60 FPS. Generata cu fizica din Build 110 cu diagnosticul oprit, identica bit cu bit cu 109 pe 24 de trasee.",
+ "results": [
+  {
+   "id": "0-50",
+   "name": "0–50 km/h",
+   "group": "Accelerație",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 4.766666666666667,
+   "values": [
+    {
+     "id": "time",
+     "label": "0–50 km/h",
+     "value": 4.666667,
+     "unit": "s"
+    },
+    {
+     "id": "first",
+     "label": "0–20 km/h",
+     "value": 1.983333,
+     "unit": "s"
+    },
+    {
+     "id": "peak",
+     "label": "Accelerația maximă",
+     "value": 3.160172,
+     "unit": "m/s²"
+    },
+    {
+     "id": "jerk",
+     "label": "Cea mai bruscă variație",
+     "value": 9.230287,
+     "unit": "m/s³"
+    },
+    {
+     "id": "spin",
+     "label": "Patinarea maximă",
+     "value": 1.008899,
+     "unit": "%"
+    },
+    {
+     "id": "trc",
+     "label": "Timp cu TRC activ",
+     "value": 0,
+     "unit": "%"
+    }
+   ],
+   "comfort": 73.17642
+  },
+  {
+   "id": "0-100",
+   "name": "0–100 km/h",
+   "group": "Accelerație",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 12.733333333333333,
+   "values": [
+    {
+     "id": "time",
+     "label": "0–100 km/h",
+     "value": 12.46667,
+     "unit": "s"
+    },
+    {
+     "id": "first",
+     "label": "0–20 km/h",
+     "value": 1.983333,
+     "unit": "s"
+    },
+    {
+     "id": "peak",
+     "label": "Accelerația maximă",
+     "value": 3.160172,
+     "unit": "m/s²"
+    },
+    {
+     "id": "jerk",
+     "label": "Cea mai bruscă variație",
+     "value": 8.145533,
+     "unit": "m/s³"
+    },
+    {
+     "id": "spin",
+     "label": "Patinarea maximă",
+     "value": 1.008899,
+     "unit": "%"
+    },
+    {
+     "id": "trc",
+     "label": "Timp cu TRC activ",
+     "value": 0,
+     "unit": "%"
+    }
+   ],
+   "comfort": 85.12223
+  },
+  {
+   "id": "100-0",
+   "name": "100–0 km/h",
+   "group": "Frânare",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 2.95,
+   "values": [
+    {
+     "id": "distance",
+     "label": "Distanța de oprire",
+     "value": 38.09375,
+     "unit": "m"
+    },
+    {
+     "id": "time",
+     "label": "Timpul până la oprire",
+     "value": 2.916667,
+     "unit": "s"
+    },
+    {
+     "id": "peak",
+     "label": "Decelerația maximă",
+     "value": 11.43253,
+     "unit": "m/s²"
+    },
+    {
+     "id": "build",
+     "label": "Până la 90% din frână",
+     "value": 0.1833333,
+     "unit": "s"
+    },
+    {
+     "id": "jerk",
+     "label": "Cea mai bruscă variație",
+     "value": 83.61906,
+     "unit": "m/s³"
+    },
+    {
+     "id": "last",
+     "label": "Smucitura de la oprire",
+     "value": 10.64039,
+     "unit": "m/s²"
+    },
+    {
+     "id": "abs",
+     "label": "Timp cu ABS activ",
+     "value": 73.71429,
+     "unit": "%"
+    },
+    {
+     "id": "yaw",
+     "label": "Rotire la oprire",
+     "value": -0.07175918,
+     "unit": "°"
+    },
+    {
+     "id": "drift",
+     "label": "Abatere laterală",
+     "value": 0.004176308,
+     "unit": "m"
+    }
+   ],
+   "comfort": 45
+  },
+  {
+   "id": "50-0",
+   "name": "50–0 km/h",
+   "group": "Frânare",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 1.5833333333333333,
+   "values": [
+    {
+     "id": "distance",
+     "label": "Distanța de oprire",
+     "value": 10.2098,
+     "unit": "m"
+    },
+    {
+     "id": "time",
+     "label": "Timpul până la oprire",
+     "value": 1.55,
+     "unit": "s"
+    },
+    {
+     "id": "peak",
+     "label": "Decelerația maximă",
+     "value": 11.30705,
+     "unit": "m/s²"
+    },
+    {
+     "id": "build",
+     "label": "Până la 90% din frână",
+     "value": 0.1833333,
+     "unit": "s"
+    },
+    {
+     "id": "jerk",
+     "label": "Cea mai bruscă variație",
+     "value": 133.5908,
+     "unit": "m/s³"
+    },
+    {
+     "id": "last",
+     "label": "Smucitura de la oprire",
+     "value": 10.6404,
+     "unit": "m/s²"
+    },
+    {
+     "id": "abs",
+     "label": "Timp cu ABS activ",
+     "value": 52.68817,
+     "unit": "%"
+    },
+    {
+     "id": "yaw",
+     "label": "Rotire la oprire",
+     "value": 0.008876543,
+     "unit": "°"
+    },
+    {
+     "id": "drift",
+     "label": "Abatere laterală",
+     "value": 0.00005721685,
+     "unit": "m"
+    }
+   ],
+   "comfort": 35
+  },
+  {
+   "id": "20-0",
+   "name": "20–0 km/h",
+   "group": "Frânare",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 0.7166666666666667,
+   "values": [
+    {
+     "id": "distance",
+     "label": "Distanța de oprire",
+     "value": 1.934799,
+     "unit": "m"
+    },
+    {
+     "id": "time",
+     "label": "Timpul până la oprire",
+     "value": 0.6833333,
+     "unit": "s"
+    },
+    {
+     "id": "peak",
+     "label": "Decelerația maximă",
+     "value": 10.73459,
+     "unit": "m/s²"
+    },
+    {
+     "id": "build",
+     "label": "Până la 90% din frână",
+     "value": 0.1666667,
+     "unit": "s"
+    },
+    {
+     "id": "jerk",
+     "label": "Cea mai bruscă variație",
+     "value": 80.54717,
+     "unit": "m/s³"
+    },
+    {
+     "id": "last",
+     "label": "Smucitura de la oprire",
+     "value": 10.63916,
+     "unit": "m/s²"
+    },
+    {
+     "id": "abs",
+     "label": "Timp cu ABS activ",
+     "value": 0,
+     "unit": "%"
+    },
+    {
+     "id": "yaw",
+     "label": "Rotire la oprire",
+     "value": 0.000006616001,
+     "unit": "°"
+    },
+    {
+     "id": "drift",
+     "label": "Abatere laterală",
+     "value": 1.150233e-7,
+     "unit": "m"
+    }
+   ],
+   "comfort": 44.99572
+  },
+  {
+   "id": "emergency",
+   "name": "Frânare de urgență din accelerație",
+   "group": "Frânare",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 2.7333333333333334,
+   "values": [
+    {
+     "id": "distance",
+     "label": "Distanța de oprire",
+     "value": 20.31683,
+     "unit": "m"
+    },
+    {
+     "id": "time",
+     "label": "Timpul până la oprire",
+     "value": 2.15,
+     "unit": "s"
+    },
+    {
+     "id": "peak",
+     "label": "Decelerația maximă",
+     "value": 11.32381,
+     "unit": "m/s²"
+    },
+    {
+     "id": "build",
+     "label": "Până la 90% din frână",
+     "value": 0.1833333,
+     "unit": "s"
+    },
+    {
+     "id": "jerk",
+     "label": "Cea mai bruscă variație",
+     "value": 93.68377,
+     "unit": "m/s³"
+    },
+    {
+     "id": "last",
+     "label": "Smucitura de la oprire",
+     "value": 10.64038,
+     "unit": "m/s²"
+    },
+    {
+     "id": "abs",
+     "label": "Timp cu ABS activ",
+     "value": 66.66667,
+     "unit": "%"
+    },
+    {
+     "id": "yaw",
+     "label": "Rotire la oprire",
+     "value": 0.02162861,
+     "unit": "°"
+    },
+    {
+     "id": "drift",
+     "label": "Abatere laterală",
+     "value": -0.001156321,
+     "unit": "m"
+    }
+   ],
+   "comfort": 45
+  },
+  {
+   "id": "gentle",
+   "name": "Oprire progresivă la bordură",
+   "group": "Condus lin",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 7.3999999999999995,
+   "values": [
+    {
+     "id": "miss",
+     "label": "Abaterea de la punct",
+     "value": 1.139797,
+     "unit": "m"
+    },
+    {
+     "id": "jerk",
+     "label": "Cea mai bruscă variație",
+     "value": 102.2494,
+     "unit": "m/s³"
+    },
+    {
+     "id": "last",
+     "label": "Smucitura de la oprire",
+     "value": 20.79596,
+     "unit": "m/s²"
+    },
+    {
+     "id": "presses",
+     "label": "Apăsări ale frânei",
+     "value": 4,
+     "unit": ""
+    }
+   ],
+   "comfort": 33.81431
+  },
+  {
+   "id": "parking",
+   "name": "Manevre la 5 km/h",
+   "group": "Condus lin",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 9,
+   "values": [
+    {
+     "id": "radius",
+     "label": "Raza minimă",
+     "value": 4.998015,
+     "unit": "m"
+    },
+    {
+     "id": "speed",
+     "label": "Viteza maximă",
+     "value": 3.710053,
+     "unit": "km/h"
+    },
+    {
+     "id": "lock",
+     "label": "Volan stânga–dreapta",
+     "value": 0.3,
+     "unit": "s"
+    },
+    {
+     "id": "jerk",
+     "label": "Smuciturile (99%)",
+     "value": 19.33449,
+     "unit": "m/s³"
+    }
+   ],
+   "comfort": 67.8808
+  },
+  {
+   "id": "hold-20",
+   "name": "Viteză constantă 20 km/h",
+   "group": "Condus lin",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 20,
+   "values": [
+    {
+     "id": "spread",
+     "label": "Oscilația vitezei",
+     "value": 1.104704,
+     "unit": "km/h"
+    },
+    {
+     "id": "jerk",
+     "label": "Smuciturile (99%)",
+     "value": 39.27824,
+     "unit": "m/s³"
+    },
+    {
+     "id": "ice",
+     "label": "Porniri și opriri ale motorului",
+     "value": 0,
+     "unit": "de ori"
+    },
+    {
+     "id": "rpm",
+     "label": "Turația maximă",
+     "value": 0,
+     "unit": "rpm"
+    }
+   ],
+   "comfort": 70
+  },
+  {
+   "id": "hold-50",
+   "name": "Viteză constantă 50 km/h",
+   "group": "Condus lin",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 20,
+   "values": [
+    {
+     "id": "spread",
+     "label": "Oscilația vitezei",
+     "value": 1.105259,
+     "unit": "km/h"
+    },
+    {
+     "id": "jerk",
+     "label": "Smuciturile (99%)",
+     "value": 39.10851,
+     "unit": "m/s³"
+    },
+    {
+     "id": "ice",
+     "label": "Porniri și opriri ale motorului",
+     "value": 56,
+     "unit": "de ori"
+    },
+    {
+     "id": "rpm",
+     "label": "Turația maximă",
+     "value": 1524.585,
+     "unit": "rpm"
+    }
+   ],
+   "comfort": 70
+  },
+  {
+   "id": "slalom",
+   "name": "Slalom 18 m, 50 km/h",
+   "group": "Manevre",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 13,
+   "values": [
+    {
+     "id": "error",
+     "label": "Abaterea de la traseu",
+     "value": 0.7459705,
+     "unit": "m"
+    },
+    {
+     "id": "lateral",
+     "label": "Accelerația laterală maximă",
+     "value": 10.52145,
+     "unit": "m/s²"
+    },
+    {
+     "id": "roll",
+     "label": "Înclinarea maximă",
+     "value": 0.1470987,
+     "unit": "°"
+    },
+    {
+     "id": "slip",
+     "label": "Deriva maximă",
+     "value": 2.82722,
+     "unit": "°"
+    },
+    {
+     "id": "end",
+     "label": "Viteza la ieșire",
+     "value": 49.5588,
+     "unit": "km/h"
+    }
+   ],
+   "comfort": 16.06974
+  },
+  {
+   "id": "radius",
+   "name": "Viraj constant, volan la capăt, 50 km/h",
+   "group": "Viraj",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 5,
+   "values": [
+    {
+     "id": "lateral",
+     "label": "Accelerația laterală",
+     "value": 11.34343,
+     "unit": "m/s²"
+    },
+    {
+     "id": "roll",
+     "label": "Înclinarea caroseriei",
+     "value": 0.1573764,
+     "unit": "°"
+    },
+    {
+     "id": "slip",
+     "label": "Unghiul de derivă",
+     "value": 2.844921,
+     "unit": "°"
+    },
+    {
+     "id": "radius",
+     "label": "Raza traiectoriei",
+     "value": 15.90834,
+     "unit": "m"
+    },
+    {
+     "id": "response",
+     "label": "Răspunsul la volan (63%)",
+     "value": 0.2166667,
+     "unit": "s"
+    },
+    {
+     "id": "transfer",
+     "label": "Sarcina pe roțile interioare",
+     "value": 8.365067,
+     "unit": "%"
+    },
+    {
+     "id": "push",
+     "label": "Forța Arcade",
+     "value": 0.04638625,
+     "unit": "m/s²"
+    }
+   ],
+   "comfort": 56.05463
+  },
+  {
+   "id": "lane-change",
+   "name": "Schimbare bruscă de bandă, 80 km/h",
+   "group": "Manevre",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 5,
+   "values": [
+    {
+     "id": "across",
+     "label": "Până la 90% din bandă",
+     "value": 1.5,
+     "unit": "s"
+    },
+    {
+     "id": "overshoot",
+     "label": "Depășirea benzii",
+     "value": 0.2159992,
+     "unit": "m"
+    },
+    {
+     "id": "lateral",
+     "label": "Accelerația laterală maximă",
+     "value": 11.49625,
+     "unit": "m/s²"
+    },
+    {
+     "id": "slip",
+     "label": "Deriva maximă",
+     "value": 1.112988,
+     "unit": "°"
+    },
+    {
+     "id": "roll",
+     "label": "Înclinarea maximă",
+     "value": 0.1600069,
+     "unit": "°"
+    },
+    {
+     "id": "swing",
+     "label": "Rotire rămasă după manevră",
+     "value": 1.065929,
+     "unit": "°/s"
+    },
+    {
+     "id": "skid",
+     "label": "Timp în derapaj",
+     "value": 16.26016,
+     "unit": "%"
+    }
+   ],
+   "comfort": 54.70924
+  },
+  {
+   "id": "elk",
+   "name": "Testul elanului (ISO 3888-2, robot pe taste)",
+   "group": "Manevre",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 5.483333333333333,
+   "values": [
+    {
+     "id": "outside",
+     "label": "Ieșirea din culoar",
+     "value": 0.6196,
+     "unit": "m"
+    },
+    {
+     "id": "lateral",
+     "label": "Accelerația laterală maximă",
+     "value": 9.010953,
+     "unit": "m/s²"
+    },
+    {
+     "id": "roll",
+     "label": "Înclinarea maximă",
+     "value": 0.1355836,
+     "unit": "°"
+    },
+    {
+     "id": "slip",
+     "label": "Deriva maximă",
+     "value": 1.928767,
+     "unit": "°"
+    },
+    {
+     "id": "exit",
+     "label": "Viteza la ieșire",
+     "value": 48.70882,
+     "unit": "km/h"
+    },
+    {
+     "id": "skid",
+     "label": "Timp în derapaj",
+     "value": 22.79635,
+     "unit": "%"
+    }
+   ],
+   "comfort": 22.95944
+  },
+  {
+   "id": "brake-in-turn",
+   "name": "Frână în viraj, 60 km/h",
+   "group": "Viraj",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 4,
+   "values": [
+    {
+     "id": "lateral",
+     "label": "Accelerația laterală",
+     "value": 11.52067,
+     "unit": "m/s²"
+    },
+    {
+     "id": "roll",
+     "label": "Înclinarea caroseriei",
+     "value": 0.159338,
+     "unit": "°"
+    },
+    {
+     "id": "slip",
+     "label": "Unghiul de derivă",
+     "value": 1.256882,
+     "unit": "°"
+    },
+    {
+     "id": "radius",
+     "label": "Raza traiectoriei",
+     "value": 22.49469,
+     "unit": "m"
+    },
+    {
+     "id": "tighten",
+     "label": "Cât se strânge virajul",
+     "value": 11.91672,
+     "unit": "%"
+    },
+    {
+     "id": "slipAfter",
+     "label": "Deriva maximă după",
+     "value": 11.20358,
+     "unit": "°"
+    },
+    {
+     "id": "dive",
+     "label": "Înclinarea în față",
+     "value": 0.9669463,
+     "unit": "°"
+    },
+    {
+     "id": "skid",
+     "label": "Timp în derapaj",
+     "value": 43.33333,
+     "unit": "%"
+    }
+   ],
+   "comfort": 22
+  },
+  {
+   "id": "lift-off",
+   "name": "Ridicarea piciorului în viraj, 60 km/h",
+   "group": "Viraj",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 4,
+   "values": [
+    {
+     "id": "lateral",
+     "label": "Accelerația laterală",
+     "value": 11.52068,
+     "unit": "m/s²"
+    },
+    {
+     "id": "roll",
+     "label": "Înclinarea caroseriei",
+     "value": 0.1593369,
+     "unit": "°"
+    },
+    {
+     "id": "slip",
+     "label": "Unghiul de derivă",
+     "value": 1.256875,
+     "unit": "°"
+    },
+    {
+     "id": "radius",
+     "label": "Raza traiectoriei",
+     "value": 22.49483,
+     "unit": "m"
+    },
+    {
+     "id": "tighten",
+     "label": "Cât se strânge virajul",
+     "value": 8.246878,
+     "unit": "%"
+    },
+    {
+     "id": "slipAfter",
+     "label": "Deriva maximă după",
+     "value": 2.563019,
+     "unit": "°"
+    },
+    {
+     "id": "dive",
+     "label": "Înclinarea în față",
+     "value": 0.1495419,
+     "unit": "°"
+    },
+    {
+     "id": "skid",
+     "label": "Timp în derapaj",
+     "value": 0,
+     "unit": "%"
+    }
+   ],
+   "comfort": 48.88632
+  },
+  {
+   "id": "recovery",
+   "name": "Revenire după derapaj cu frâna de mână, pe ud",
+   "group": "Aderență",
+   "ground": "ud",
+   "fps": 60,
+   "seconds": 7,
+   "values": [
+    {
+     "id": "slip",
+     "label": "Deriva maximă",
+     "value": 8.83191,
+     "unit": "°"
+    },
+    {
+     "id": "back",
+     "label": "Timpul de revenire",
+     "value": 0.2666667,
+     "unit": "s"
+    },
+    {
+     "id": "spun",
+     "label": "Rotire totală",
+     "value": 56.02892,
+     "unit": "°"
+    },
+    {
+     "id": "left",
+     "label": "Viteza rămasă",
+     "value": 36.16873,
+     "unit": "km/h"
+    }
+   ],
+   "comfort": 45.73276
+  },
+  {
+   "id": "space-w",
+   "name": "Spațiu + W de pe loc",
+   "group": "Accelerație",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 4,
+   "values": [
+    {
+     "id": "moved",
+     "label": "Deplasare",
+     "value": 1.134859,
+     "unit": "m"
+    },
+    {
+     "id": "spin",
+     "label": "Patinarea roților din față",
+     "value": 0.06505138,
+     "unit": "%"
+    },
+    {
+     "id": "trc",
+     "label": "Timp cu TRC activ",
+     "value": 0,
+     "unit": "%"
+    },
+    {
+     "id": "turn",
+     "label": "Rotire",
+     "value": 0.01039032,
+     "unit": "°"
+    }
+   ],
+   "comfort": 73.63501
+  },
+  {
+   "id": "bump",
+   "name": "Denivelare de 6 cm, 50 km/h",
+   "group": "Suspensie",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 9,
+   "values": [
+    {
+     "id": "vertical",
+     "label": "Accelerația verticală maximă",
+     "value": 5.266126,
+     "unit": "m/s²"
+    },
+    {
+     "id": "heave",
+     "label": "Săritura caroseriei",
+     "value": 29.50799,
+     "unit": "mm"
+    },
+    {
+     "id": "pitch",
+     "label": "Tangajul maxim",
+     "value": 1.2768,
+     "unit": "°"
+    },
+    {
+     "id": "air",
+     "label": "Roată fără contact",
+     "value": 0,
+     "unit": "%"
+    },
+    {
+     "id": "calm",
+     "label": "Liniștire",
+     "value": 0.65,
+     "unit": "s"
+    }
+   ],
+   "comfort": 77.94516
+  },
+  {
+   "id": "kerb",
+   "name": "Bordură cu roțile din dreapta, 30 km/h",
+   "group": "Suspensie",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 16,
+   "values": [
+    {
+     "id": "vertical",
+     "label": "Accelerația verticală maximă",
+     "value": 15.2994,
+     "unit": "m/s²"
+    },
+    {
+     "id": "roll",
+     "label": "Înclinarea maximă",
+     "value": 2.780079,
+     "unit": "°"
+    },
+    {
+     "id": "air",
+     "label": "Roată fără contact",
+     "value": 10.66667,
+     "unit": "%"
+    },
+    {
+     "id": "steer",
+     "label": "Abaterea direcției",
+     "value": 0.5338486,
+     "unit": "°"
+    }
+   ],
+   "comfort": 18.27748
+  },
+  {
+   "id": "hill",
+   "name": "Pornire în rampă de 12%",
+   "group": "Condus lin",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 9,
+   "values": [
+    {
+     "id": "back",
+     "label": "Alunecare înapoi",
+     "value": 0.04043579,
+     "unit": "m"
+    },
+    {
+     "id": "held",
+     "label": "Ținută fără pedală",
+     "value": 100,
+     "unit": "%"
+    },
+    {
+     "id": "start",
+     "label": "Până la 10 km/h",
+     "value": 1.7,
+     "unit": "s"
+    }
+   ],
+   "comfort": 66.27854
+  },
+  {
+   "id": "high-speed",
+   "name": "Stabilitate la 130 km/h",
+   "group": "Manevre",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 6,
+   "values": [
+    {
+     "id": "lateral",
+     "label": "Accelerația laterală maximă",
+     "value": 9.159173,
+     "unit": "m/s²"
+    },
+    {
+     "id": "slip",
+     "label": "Deriva maximă",
+     "value": 0.9235567,
+     "unit": "°"
+    },
+    {
+     "id": "settle",
+     "label": "Liniștire după manevră",
+     "value": 0.3333333,
+     "unit": "s"
+    },
+    {
+     "id": "drift",
+     "label": "Abatere laterală",
+     "value": -4.424416,
+     "unit": "m"
+    }
+   ],
+   "comfort": 61.68262
+  },
+  {
+   "id": "wet",
+   "name": "50–0 km/h pe ud",
+   "group": "Frânare",
+   "ground": "ud",
+   "fps": 60,
+   "seconds": 2.05,
+   "values": [
+    {
+     "id": "distance",
+     "label": "Distanța de oprire",
+     "value": 13.45875,
+     "unit": "m"
+    },
+    {
+     "id": "time",
+     "label": "Timpul până la oprire",
+     "value": 2.033333,
+     "unit": "s"
+    },
+    {
+     "id": "peak",
+     "label": "Decelerația maximă",
+     "value": 8.502331,
+     "unit": "m/s²"
+    },
+    {
+     "id": "build",
+     "label": "Până la 90% din frână",
+     "value": 0.08333333,
+     "unit": "s"
+    },
+    {
+     "id": "jerk",
+     "label": "Cea mai bruscă variație",
+     "value": 81.14294,
+     "unit": "m/s³"
+    },
+    {
+     "id": "last",
+     "label": "Smucitura de la oprire",
+     "value": 7.728795,
+     "unit": "m/s²"
+    },
+    {
+     "id": "abs",
+     "label": "Timp cu ABS activ",
+     "value": 66.39344,
+     "unit": "%"
+    },
+    {
+     "id": "yaw",
+     "label": "Rotire la oprire",
+     "value": 0.02226517,
+     "unit": "°"
+    },
+    {
+     "id": "drift",
+     "label": "Abatere laterală",
+     "value": 0.0009632783,
+     "unit": "m"
+    }
+   ],
+   "comfort": 45
+  },
+  {
+   "id": "ice",
+   "name": "50–0 km/h pe gheață",
+   "group": "Frânare",
+   "ground": "gheață",
+   "fps": 60,
+   "seconds": 6.4,
+   "values": [
+    {
+     "id": "distance",
+     "label": "Distanța de oprire",
+     "value": 45.70246,
+     "unit": "m"
+    },
+    {
+     "id": "time",
+     "label": "Timpul până la oprire",
+     "value": 6.333333,
+     "unit": "s"
+    },
+    {
+     "id": "peak",
+     "label": "Decelerația maximă",
+     "value": 2.647305,
+     "unit": "m/s²"
+    },
+    {
+     "id": "build",
+     "label": "Până la 90% din frână",
+     "value": 0.03333333,
+     "unit": "s"
+    },
+    {
+     "id": "jerk",
+     "label": "Cea mai bruscă variație",
+     "value": 17.9846,
+     "unit": "m/s³"
+    },
+    {
+     "id": "last",
+     "label": "Smucitura de la oprire",
+     "value": 2.182588,
+     "unit": "m/s²"
+    },
+    {
+     "id": "abs",
+     "label": "Timp cu ABS activ",
+     "value": 76.31579,
+     "unit": "%"
+    },
+    {
+     "id": "yaw",
+     "label": "Rotire la oprire",
+     "value": -0.003484201,
+     "unit": "°"
+    },
+    {
+     "id": "drift",
+     "label": "Abatere laterală",
+     "value": 0.0008606647,
+     "unit": "m"
+    }
+   ],
+   "comfort": 82.40979
+  },
+  {
+   "id": "split-right",
+   "name": "60–0 km/h, dreapta pe gheață",
+   "group": "Aderență",
+   "ground": "dreapta pe gheață",
+   "fps": 60,
+   "seconds": 2.75,
+   "values": [
+    {
+     "id": "distance",
+     "label": "Distanța de oprire",
+     "value": 24.209,
+     "unit": "m"
+    },
+    {
+     "id": "time",
+     "label": "Timpul până la oprire",
+     "value": 2.733333,
+     "unit": "s"
+    },
+    {
+     "id": "peak",
+     "label": "Decelerația maximă",
+     "value": 10.64065,
+     "unit": "m/s²"
+    },
+    {
+     "id": "build",
+     "label": "Până la 90% din frână",
+     "value": 2.616667,
+     "unit": "s"
+    },
+    {
+     "id": "jerk",
+     "label": "Cea mai bruscă variație",
+     "value": 64.09772,
+     "unit": "m/s³"
+    },
+    {
+     "id": "last",
+     "label": "Smucitura de la oprire",
+     "value": 10.64065,
+     "unit": "m/s²"
+    },
+    {
+     "id": "abs",
+     "label": "Timp cu ABS activ",
+     "value": 82.92683,
+     "unit": "%"
+    },
+    {
+     "id": "yaw",
+     "label": "Rotire la oprire",
+     "value": -5.65703,
+     "unit": "°"
+    },
+    {
+     "id": "drift",
+     "label": "Abatere laterală",
+     "value": -1.194628,
+     "unit": "m"
+    }
+   ],
+   "comfort": 20
+  },
+  {
+   "id": "split-left",
+   "name": "60–0 km/h, stânga pe gheață",
+   "group": "Aderență",
+   "ground": "stânga pe gheață",
+   "fps": 60,
+   "seconds": 2.7666666666666666,
+   "values": [
+    {
+     "id": "distance",
+     "label": "Distanța de oprire",
+     "value": 24.31175,
+     "unit": "m"
+    },
+    {
+     "id": "time",
+     "label": "Timpul până la oprire",
+     "value": 2.75,
+     "unit": "s"
+    },
+    {
+     "id": "peak",
+     "label": "Decelerația maximă",
+     "value": 10.64065,
+     "unit": "m/s²"
+    },
+    {
+     "id": "build",
+     "label": "Până la 90% din frână",
+     "value": 2.633333,
+     "unit": "s"
+    },
+    {
+     "id": "jerk",
+     "label": "Cea mai bruscă variație",
+     "value": 57.25153,
+     "unit": "m/s³"
+    },
+    {
+     "id": "last",
+     "label": "Smucitura de la oprire",
+     "value": 10.64065,
+     "unit": "m/s²"
+    },
+    {
+     "id": "abs",
+     "label": "Timp cu ABS activ",
+     "value": 83.0303,
+     "unit": "%"
+    },
+    {
+     "id": "yaw",
+     "label": "Rotire la oprire",
+     "value": 5.6169,
+     "unit": "°"
+    },
+    {
+     "id": "drift",
+     "label": "Abatere laterală",
+     "value": 1.195068,
+     "unit": "m"
+    }
+   ],
+   "comfort": 25
+  },
+  {
+   "id": "wheelspin",
+   "name": "Pornire cu o roată motoare pe gheață",
+   "group": "Aderență",
+   "ground": "dreapta pe gheață",
+   "fps": 60,
+   "seconds": 8,
+   "values": [
+    {
+     "id": "time",
+     "label": "0–30 km/h",
+     "value": null,
+     "unit": "s"
+    },
+    {
+     "id": "spin",
+     "label": "Patinarea roții de pe gheață",
+     "value": 98.94436,
+     "unit": "%"
+    },
+    {
+     "id": "trc",
+     "label": "Timp cu TRC activ",
+     "value": 94.375,
+     "unit": "%"
+    },
+    {
+     "id": "hunt",
+     "label": "Tăieri repetate ale cuplului",
+     "value": 63,
+     "unit": "de ori"
+    },
+    {
+     "id": "yaw",
+     "label": "Rotire",
+     "value": 0.1337366,
+     "unit": "°"
+    }
+   ],
+   "comfort": 86.6285
+  },
+  {
+   "id": "oversteer",
+   "name": "Supravirare provocată pe ud, fără corecție",
+   "group": "Aderență",
+   "ground": "ud",
+   "fps": 60,
+   "seconds": 6,
+   "values": [
+    {
+     "id": "slip",
+     "label": "Deriva maximă",
+     "value": 8.025791,
+     "unit": "°"
+    },
+    {
+     "id": "spun",
+     "label": "Rotire totală",
+     "value": 67.51011,
+     "unit": "°"
+    },
+    {
+     "id": "skid",
+     "label": "Timp în derapaj",
+     "value": 28.33333,
+     "unit": "%"
+    }
+   ],
+   "comfort": 40.99728
+  },
+  {
+   "id": "understeer",
+   "name": "Subvirare provocată pe ud, 80 km/h",
+   "group": "Aderență",
+   "ground": "ud",
+   "fps": 60,
+   "seconds": 4,
+   "values": [
+    {
+     "id": "lateral",
+     "label": "Accelerația laterală",
+     "value": 8.399621,
+     "unit": "m/s²"
+    },
+    {
+     "id": "roll",
+     "label": "Înclinarea caroseriei",
+     "value": 0.1161496,
+     "unit": "°"
+    },
+    {
+     "id": "slip",
+     "label": "Unghiul de derivă",
+     "value": -0.9052656,
+     "unit": "°"
+    },
+    {
+     "id": "radius",
+     "label": "Raza traiectoriei",
+     "value": 54.41029,
+     "unit": "m"
+    },
+    {
+     "id": "short",
+     "label": "Rotire lipsă față de volan",
+     "value": 21.15102,
+     "unit": "°/s"
+    },
+    {
+     "id": "skid",
+     "label": "Timp în derapaj",
+     "value": 90.83333,
+     "unit": "%"
+    }
+   ],
+   "comfort": 50
+  },
+  {
+   "id": "avoid",
+   "name": "Evitarea unui obstacol, 60 km/h",
+   "group": "Manevre",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 5,
+   "values": [
+    {
+     "id": "across",
+     "label": "Până la 90% din bandă",
+     "value": 1.633333,
+     "unit": "s"
+    },
+    {
+     "id": "overshoot",
+     "label": "Depășirea benzii",
+     "value": 0.1464823,
+     "unit": "m"
+    },
+    {
+     "id": "lateral",
+     "label": "Accelerația laterală maximă",
+     "value": 11.17152,
+     "unit": "m/s²"
+    },
+    {
+     "id": "slip",
+     "label": "Deriva maximă",
+     "value": 1.663991,
+     "unit": "°"
+    },
+    {
+     "id": "roll",
+     "label": "Înclinarea maximă",
+     "value": 0.1553336,
+     "unit": "°"
+    },
+    {
+     "id": "swing",
+     "label": "Rotire rămasă după manevră",
+     "value": 1.293521,
+     "unit": "°/s"
+    },
+    {
+     "id": "skid",
+     "label": "Timp în derapaj",
+     "value": 17.54386,
+     "unit": "%"
+    }
+   ],
+   "comfort": 54.86452
+  },
+  {
+   "id": "avoid-brake",
+   "name": "Frânare și evitare, 60 km/h",
+   "group": "Manevre",
+   "ground": "uscat",
+   "fps": 60,
+   "seconds": 5,
+   "values": [
+    {
+     "id": "across",
+     "label": "Până la 90% din bandă",
+     "value": 2.316667,
+     "unit": "s"
+    },
+    {
+     "id": "overshoot",
+     "label": "Depășirea benzii",
+     "value": -0.3178739,
+     "unit": "m"
+    },
+    {
+     "id": "lateral",
+     "label": "Accelerația laterală maximă",
+     "value": 10.43984,
+     "unit": "m/s²"
+    },
+    {
+     "id": "slip",
+     "label": "Deriva maximă",
+     "value": 2.556582,
+     "unit": "°"
+    },
+    {
+     "id": "roll",
+     "label": "Înclinarea maximă",
+     "value": 0.1662183,
+     "unit": "°"
+    },
+    {
+     "id": "swing",
+     "label": "Rotire rămasă după manevră",
+     "value": 0.06717766,
+     "unit": "°/s"
+    },
+    {
+     "id": "skid",
+     "label": "Timp în derapaj",
+     "value": 12.2807,
+     "unit": "%"
+    },
+    {
+     "id": "distance",
+     "label": "Distanța de oprire",
+     "value": 20.3502,
+     "unit": "m"
+    }
+   ],
+   "comfort": 4.606592
+  },
+  {
+   "id": "avoid-wet",
+   "name": "Frânare și evitare pe ud, 60 km/h",
+   "group": "Manevre",
+   "ground": "ud",
+   "fps": 60,
+   "seconds": 5,
+   "values": [
+    {
+     "id": "across",
+     "label": "Până la 90% din bandă",
+     "value": 2.366667,
+     "unit": "s"
+    },
+    {
+     "id": "overshoot",
+     "label": "Depășirea benzii",
+     "value": -0.2948029,
+     "unit": "m"
+    },
+    {
+     "id": "lateral",
+     "label": "Accelerația laterală maximă",
+     "value": 7.533773,
+     "unit": "m/s²"
+    },
+    {
+     "id": "slip",
+     "label": "Deriva maximă",
+     "value": 2.219003,
+     "unit": "°"
+    },
+    {
+     "id": "roll",
+     "label": "Înclinarea maximă",
+     "value": 0.1045592,
+     "unit": "°"
+    },
+    {
+     "id": "swing",
+     "label": "Rotire rămasă după manevră",
+     "value": 0.4108058,
+     "unit": "°/s"
+    },
+    {
+     "id": "skid",
+     "label": "Timp în derapaj",
+     "value": 15.35088,
+     "unit": "%"
+    },
+    {
+     "id": "distance",
+     "label": "Distanța de oprire",
+     "value": 20.98693,
+     "unit": "m"
+    }
+   ],
+   "comfort": 7.105114
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "chisinau-taxi",
+  "private": true,
+  "description": "Chișinău Taxi — joc static servit din dist/. Fără pas de build.",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "test": "node --test *.test.mjs",
+    "check": "node scripts/check.mjs",
+    "test:boot": "node tests/boot.mjs",
+    "serve": "python3 -m http.server 8000 --bind 127.0.0.1 --directory dist"
+  }
+}

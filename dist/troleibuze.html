@@ -1,0 +1,126 @@
+<!doctype html><html lang="ro"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rute de troleibuz · Chișinău Taxi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1621;color:#f5f8fc;font:15px/1.45 system-ui,sans-serif;--gold:#ffcc36;--light:#aabed2;color-scheme:dark}
+main{max-width:1070px;margin:auto;padding:20px}
+header{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:650;color:var(--light)}
+header a{color:white;text-decoration:none;font-size:17px;font-weight:900;font-style:italic;letter-spacing:-.7px}b,a{color:var(--gold)}
+h1{font-size:clamp(25px,4vw,36px);letter-spacing:-1px;margin:20px 0 12px}
+input,button,select{font:inherit;color:inherit;background:#1a293b;border:1px solid #33465a;border-radius:12px;padding:10px 12px;min-height:44px}
+button,select{cursor:pointer}input,select{width:100%;font-size:16px}
+#numbers{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 22px}
+#numbers button{min-width:44px;font-weight:700}
+button[aria-pressed=true],#badge{background:var(--gold);color:#101922}
+article{display:grid;grid-template-columns:1.55fr 1fr;gap:16px}
+aside,figure{margin:0;min-width:0;background:#142133;border-radius:18px;overflow:hidden;border:1px solid #2a3a50}
+figure{position:relative;background:#101b28;display:flex;flex-direction:column}
+canvas{width:100%;height:420px;flex:auto;min-height:0}
+figcaption{padding:10px 16px;background:#1b2b3d;display:flex;align-items:center;gap:12px;font-weight:600}
+#badge{font-size:20px;line-height:36px;border-radius:9px;min-width:44px;text-align:center}
+aside{padding:12px}select{font-size:14px;margin-bottom:8px;font-weight:600}
+#stops{overflow:auto;max-height:400px;scrollbar-width:thin}
+#stops button{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:none;background:none;font-size:14px;padding:7px}
+#stops button[aria-pressed=true]{background:#26394d;color:var(--gold)}
+#stops span{min-width:25px;font-size:12px;text-align:center;font-weight:700;color:var(--light)}
+#stops button[aria-pressed=true] span{color:var(--gold)}
+#numbers button:hover,#stops button:hover{box-shadow:inset 0 0 0 1px var(--gold)}
+small,footer{font-size:13px;color:var(--light)}footer{margin-top:16px}
+[hidden]{display:none!important}
+@media(max-width:710px){main{padding:14px}article{display:block}figure{margin-bottom:10px}canvas{height:265px}#numbers{flex-wrap:nowrap;overflow-x:auto;margin-bottom:12px;padding-bottom:5px}header{font-size:11px}header a{font-size:14px}#stops{max-height:42vh}}
+</style>
+<main>
+<header><a href="./">CHIȘINĂU <b>TAXI</b></a><span>31 de rute · 486 de opriri</span></header>
+<h1>Rute de troleibuz</h1>
+<input type="search" placeholder="Caută o stație sau numărul rutei" aria-label="Stație sau număr de rută" id="search">
+<div id="numbers" aria-label="Rute"></div>
+<p id="message">Se încarcă harta…</p>
+<article hidden>
+<figure><canvas aria-label="Traseu pe harta străzilor principale"></canvas><figcaption><b id="badge"></b><span id="caption"></span></figcaption></figure>
+<aside><select id="way" aria-label="Sensul de circulație"></select><select id="pattern" aria-label="Varianta de parcurs"></select>
+<div id="stops"></div></aside>
+</article>
+<footer>Stații în ordinea de parcurs. Linia de pe hartă arată traseul general al sensului ales. Unele curse parcurg doar o parte din el. Fundalul folosește străzile principale din joc.<br>
+<a href="https://external.gtfs.ro/chisinau/CHISINAU.zip">GTFS Chișinău · RTEC</a> din 16 noiembrie 2026, fără devieri în timp real. Străzi © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</footer>
+</main>
+<script type="module">
+const el=id=>document.getElementById(id)
+const canvas=document.querySelector('canvas'),frame=document.querySelector('article'),ctx=canvas.getContext('2d')
+const query=el('search'),way=el('way'),pattern=el('pattern'),numbers=el('numbers'),list=el('stops')
+const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim()
+async function start(){
+ const {lines,stops,roads}=await (await fetch('./troleibuze.json')).json()
+ let active='24',chosen=-1,filter='',points=[]
+ const name=id=>stops[id][0]
+ const matches=id=>clean(name(id)).includes(filter)
+ function draw(){
+  if(frame.hidden||!points.length)return
+  const w=canvas.clientWidth,h=canvas.clientHeight,scale=Math.min(2,devicePixelRatio)
+  canvas.width=w*scale;canvas.height=h*scale;ctx.scale(scale,scale)
+  const path=lines[active][way.value][0],all=path.concat(points.map(i=>stops[i].slice(1)))
+  const xs=all.map(p=>p[0]),ys=all.map(p=>p[1]),minX=Math.min(...xs),minY=Math.min(...ys),dx=Math.max(...xs)-minX,dy=Math.max(...ys)-minY
+  const k=Math.min((w-48)/dx,(h-48)/dy),X=x=>w/2+k*(x-minX-dx/2),Y=y=>h/2+k*(y-minY-dy/2)
+  function trace(p){ctx.moveTo(X(p[0][0]),Y(p[0][1]));for(let [x,y] of p)ctx.lineTo(X(x),Y(y))}
+  ctx.lineJoin='round';ctx.lineCap='round'
+  ctx.beginPath();roads.forEach(trace);ctx.strokeStyle='#293c4e';ctx.lineWidth=1.5;ctx.stroke()
+  ctx.beginPath();trace(path);ctx.lineWidth=4;ctx.strokeStyle='#ffcb32';ctx.stroke()
+  function marker(i){
+   const [,x,y]=stops[points[i]],focus=i===chosen,end=i===0||i===points.length-1
+   ctx.beginPath();ctx.arc(X(x),Y(y),focus?8:end?6:3.5,0,Math.PI*2);ctx.fillStyle=focus?'#47e9da':end?'#ffcd3c':'white';ctx.fill()
+   ctx.strokeStyle='#0c1521';ctx.lineWidth=1.6;ctx.stroke()
+  }
+  points.forEach((_,i)=>marker(i));if(chosen>=0)marker(chosen)
+  canvas.onclick=e=>{
+   let best=Infinity,index=0
+   points.forEach((id,i)=>{const [,x,y]=stops[id],d=Math.hypot(X(x)-e.offsetX,Y(y)-e.offsetY);if(d<best){best=d;index=i}})
+   if(best<25)focusStop(index)
+  }
+ }
+ function focusStop(i){
+  chosen=i
+  Array.from(list.children).forEach((b,j)=>b.setAttribute('aria-pressed',j===i))
+  list.scrollTop=i<0?0:list.children[i].offsetTop-list.children[0].offsetTop-60
+  el('caption').textContent=i<0?points.length+' stații · '+name(points[0])+' → '+name(points.at(-1)):(i+1)+' / '+points.length+' · '+name(points[i])
+  draw()
+ }
+ function showStops(){
+  points=lines[active][way.value][1][pattern.value]
+  list.replaceChildren()
+  points.forEach((id,i)=>{
+   const b=document.createElement('button'),n=document.createElement('span')
+   n.textContent=i+1;b.append(n,name(id));b.onclick=()=>focusStop(i);list.append(b)
+  })
+  focusStop(filter?points.findIndex(matches):-1)
+ }
+ function showVariants(){
+  const variants=lines[active][way.value][1]
+  pattern.replaceChildren(...variants.map((ids,i)=>new Option((i?'Varianta '+(i+1):'Principală')+' · '+ids.length+' stații',i)))
+  pattern.hidden=variants.length<2
+  pattern.selectedIndex=Math.max(0,variants.findIndex(ids=>ids.some(matches)))
+  showStops()
+ }
+ function open(n){
+  active=n;el('badge').textContent=n
+  for(const b of numbers.children)b.setAttribute('aria-pressed',b.textContent===n)
+  way.replaceChildren(...lines[n].map(([,seq],i)=>new Option(name(seq[0][0])+' → '+name(seq[0].at(-1)),i)))
+  way.selectedIndex=Math.max(0,lines[n].findIndex(([,seq])=>seq.some(ids=>ids.some(matches))))
+  showVariants()
+ }
+ function refresh(){
+  filter=clean(query.value)
+  const ids=Object.keys(lines).filter(n=>n.startsWith(filter)||lines[n].some(([,seq])=>seq.some(ids=>ids.some(matches))))
+  numbers.replaceChildren()
+  frame.hidden=!ids.length;el('message').hidden=!!ids.length;el('message').textContent='Nu am găsit nicio rută.'
+  for(const n of ids){
+   const b=document.createElement('button');b.textContent=n;b.onclick=()=>open(n);numbers.append(b)
+  }
+  if(ids.length){
+   open(ids.includes(filter)?filter:ids.includes(active)?active:ids[0])
+   const b=numbers.querySelector('[aria-pressed=true]')
+   numbers.scrollLeft=b.offsetLeft-numbers.offsetLeft-numbers.clientWidth/2+22
+  }
+ }
+ query.oninput=refresh;way.onchange=showVariants;pattern.onchange=showStops
+ refresh();new ResizeObserver(draw).observe(canvas)
+}
+start().catch(e=>{el('message').hidden=false;el('message').textContent='Harta nu s-a încărcat. Reîncarcă pagina.';console.error(e)})
+</script></html>

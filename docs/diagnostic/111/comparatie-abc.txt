@@ -1,0 +1,235 @@
+Coloane: A, B, C. Stil Arcade, NORMAL, 60 pasi/s, simulat accelerat.
+## 0-50
+  time s                 4.67     4.67     4.78
+  first s                1.98     1.98     2.12
+  peak m/s²              3.16     3.16     3.21
+  jerk m/s³              9.23     9.23     5.81
+  spin %                 1.01     1.80     1.26
+  trc %                  0.00     0.00     0.00
+## 0-100
+  time s                12.47    12.47    12.23
+  first s                1.98     1.98     2.12
+  peak m/s²              3.16     3.16     3.21
+  jerk m/s³              8.15     8.15     5.01
+  spin %                 1.01     1.80     1.26
+  trc %                  0.00     0.00     0.00
+## 100-0
+  distance m            38.09    44.25    47.33
+  time s                 2.92     3.35     3.63
+  peak m/s²             11.43     9.91     9.94
+  build s                0.18     0.20     0.32
+  jerk m/s³             83.62    57.42    73.94
+  last m/s²             10.64     9.09     3.25
+  abs %                 73.71    75.62    70.18
+  yaw °                 -0.07     0.23    -0.11
+  drift m                0.00     0.03    -0.00
+## 50-0
+  distance m            10.21    12.12    13.64
+  time s                 1.55     1.80     2.10
+  peak m/s²             11.31     9.77     9.99
+  build s                0.18     0.20     0.32
+  jerk m/s³            133.59    89.20    94.75
+  last m/s²             10.64     9.09     3.14
+  abs %                 52.69    56.48    49.21
+  yaw °                  0.01     0.01    -0.00
+  drift m                0.00     0.00    -0.00
+## 20-0
+  distance m             1.93     2.35     3.21
+  time s                 0.68     0.82     1.15
+  peak m/s²             10.73     9.72     9.45
+  build s                0.17     0.20     0.30
+  jerk m/s³             80.55    94.59    64.14
+  last m/s²             10.64     9.10     3.21
+  abs %                  0.00     4.08     8.70
+  yaw °                  0.00     0.00    -0.00
+  drift m                0.00     0.00    -0.00
+## emergency
+  distance m            20.32    23.81    25.99
+  time s                 2.15     2.48     2.78
+  peak m/s²             11.32     9.70    10.00
+  build s                0.18     0.18     0.32
+  jerk m/s³             93.68    78.61    84.03
+  last m/s²             10.64     9.09     3.28
+  abs %                 66.67    67.79    61.68
+  yaw °                  0.02     0.06    -0.11
+  drift m               -0.00     0.00    -0.00
+## gentle
+  miss m                 1.14     2.11     0.10
+  jerk m/s³            102.25    87.51    51.17
+  last m/s²             20.80    15.51     1.90
+  presses                4.00     4.00     2.00
+## parking
+  radius m               5.00     5.02     5.03
+  speed km/h             3.71     3.97     4.36
+  lock s                 0.30     0.37     0.00
+  jerk m/s³             19.33    13.97     5.92
+## hold-20
+  spread km/h            1.10     1.10     1.43
+  jerk m/s³             39.28    39.24    12.81
+  ice de ori             0.00     0.00     0.00
+  rpm rpm                0.00     0.00     0.00
+## hold-50
+  spread km/h            1.11     1.11     1.43
+  jerk m/s³             39.11    39.08    12.39
+  ice de ori            56.00    56.00     1.00
+  rpm rpm             1524.59  1525.29  1975.14
+## slalom
+  error m                0.75     0.73     0.63
+  lateral m/s²          10.52     8.59     7.71
+  roll °                 0.15     2.41     3.66
+  slip °                 2.83     2.02     1.68
+  end km/h              49.56    49.59    48.80
+## radius
+  lateral m/s²          11.34     9.19     7.90
+  roll °                 0.16     2.60     3.40
+  slip °                 2.84     2.01     0.93
+  radius m              15.91    20.05    22.36
+  response s             0.22     0.25     0.23
+  transfer %             8.37    15.10    19.66
+  push m/s²              0.05     0.00     0.00
+## lane-change
+  across s               1.50     1.52     1.35
+  overshoot m            0.22     0.20    -0.02
+  lateral m/s²          11.50     9.70     6.43
+  slip °                 1.11     1.09     1.27
+  roll °                 0.16     2.71     2.78
+  swing °/s              1.07     0.94     0.04
+  skid %                16.26    14.23     0.00
+## elk
+  outside m              0.62     0.60     0.48
+  lateral m/s²           9.01     7.66     7.70
+  roll °                 0.14     2.11     3.67
+  slip °                 1.93     1.37     2.24
+  exit km/h             48.71    48.95    42.19
+  skid %                22.80    17.63     0.00
+## brake-in-turn
+  lateral m/s²          11.52     9.89     7.45
+  roll °                 0.16     2.80     3.21
+  slip °                 1.26     0.65    -0.15
+  radius m              22.49    26.66    35.08
+  tighten %             11.92     8.30    23.03
+  slipAfter °           11.20    10.38     4.76
+  dive °                 0.97     1.28     0.96
+  skid %                43.33    18.33    86.67
+## lift-off
+  lateral m/s²          11.52     9.89     7.45
+  roll °                 0.16     2.80     3.21
+  slip °                 1.26     0.65    -0.15
+  radius m              22.49    26.66    35.08
+  tighten %              8.25     7.30    13.33
+  slipAfter °            2.56     1.52     0.56
+  dive °                 0.15     0.18     0.34
+  skid %                 0.00     0.00    89.17
+## recovery
+  slip °                 8.83     9.93    14.42
+  back s                 0.27     0.42     0.70
+  spun °                56.03    53.84    50.42
+  left km/h             36.17    38.16    39.99
+## space-w
+  moved m                1.13     1.46     3.20
+  spin %                 0.07    98.42     0.16
+  trc %                  0.00     0.00     0.00
+  turn °                 0.01     0.01     0.00
+## bump
+  vertical m/s²          5.27     3.88     3.07
+  heave mm              29.51    26.92    27.34
+  pitch °                1.28     1.22     1.01
+  air %                  0.00     0.00     0.00
+  calm s                 0.65     0.70     1.05
+## kerb
+  vertical m/s²         15.30     2.23     2.43
+  roll °                 2.78     2.92     3.00
+  air %                 10.67     0.00     0.00
+  steer °                0.53     0.05     0.09
+## hill
+  back m                 0.04     0.04     0.09
+  held %               100.00   100.00   100.00
+  start s                1.70     1.70     1.87
+## high-speed
+  lateral m/s²           9.16     6.89     2.86
+  slip °                 0.92     0.93     0.69
+  settle s               0.33     0.38     0.25
+  drift m               -4.42    -3.79     0.77
+## wet
+  distance m            13.46    15.73    17.04
+  time s                 2.03     2.33     2.60
+  peak m/s²              8.50     7.23     7.24
+  build s                0.08     0.12     0.27
+  jerk m/s³             81.14    64.67    37.87
+  last m/s²              7.73     6.61     3.15
+  abs %                 66.39    67.14    57.05
+  yaw °                  0.02     0.01     0.16
+  drift m                0.00     0.00     0.01
+## ice
+  distance m            45.70    51.11    69.47
+  time s                 6.33     7.17    10.17
+  peak m/s²              2.65     2.35     1.75
+  build s                0.03     0.03     0.07
+  jerk m/s³             17.98    10.68     7.04
+  last m/s²              2.18     1.86     1.41
+  abs %                 76.32    75.58    71.31
+  yaw °                 -0.00     0.02    -0.01
+  drift m                0.00     0.00    -0.00
+## split-right
+  distance m            24.21    27.69    42.61
+  time s                 2.73     3.07     4.25
+  peak m/s²             10.64     9.09     8.64
+  build s                2.62     2.92     3.15
+  jerk m/s³             64.10    45.70    82.84
+  last m/s²             10.64     9.09     3.25
+  abs %                 82.93    82.61    81.18
+  yaw °                 -5.66    -5.76    -7.54
+  drift m               -1.19    -1.44    -2.78
+## split-left
+  distance m            24.31    27.64    42.56
+  time s                 2.75     3.07     4.23
+  peak m/s²             10.64     9.09     8.73
+  build s                2.63     2.92     3.17
+  jerk m/s³             57.25    43.31    82.44
+  last m/s²             10.64     9.09     3.31
+  abs %                 83.03    82.07    81.10
+  yaw °                  5.62     6.21     7.55
+  drift m                1.20     1.57     2.79
+## wheelspin
+  time s                 null     null     4.48
+  spin %                98.94    98.98    98.98
+  trc %                 94.38    94.17    99.58
+  hunt de ori           63.00    76.00    45.00
+  yaw °                  0.13     0.14     4.94
+## oversteer
+  slip °                 8.03     9.93    14.47
+  spun °                67.51    73.07    84.66
+  skid %                28.33    15.56    28.33
+## understeer
+  lateral m/s²           8.40     7.21     4.89
+  roll °                 0.12     2.04     2.11
+  slip °                -0.91    -1.18    -0.73
+  radius m              54.41    64.35    97.22
+  short °/s             21.15    15.35     4.49
+  skid %                90.83    87.50     0.00
+## avoid
+  across s               1.63     1.65     1.42
+  overshoot m            0.15     0.14     0.02
+  lateral m/s²          11.17     9.19     7.39
+  slip °                 1.66     0.99     1.46
+  roll °                 0.16     2.55     3.25
+  swing °/s              1.29     1.42     6.62
+  skid %                17.54    18.42     0.00
+## avoid-brake
+  across s               2.32     null     1.83
+  overshoot m           -0.32    -0.46    -0.03
+  lateral m/s²          10.44     9.54     7.55
+  slip °                 2.56     2.20     8.41
+  roll °                 0.17     2.62     3.18
+  swing °/s              0.07     0.05    10.17
+  skid %                12.28     9.21    11.35
+  distance m            20.35    18.44    27.22
+## avoid-wet
+  across s               2.37     2.32     1.93
+  overshoot m           -0.29    -0.24    -0.02
+  lateral m/s²           7.53     6.68     5.86
+  slip °                 2.22     2.49     2.80
+  roll °                 0.10     1.81     2.51
+  swing °/s              0.41     0.98     6.20
+  skid %                15.35    25.44     0.00
+  distance m            20.99    23.07     null

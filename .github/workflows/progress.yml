@@ -1,0 +1,39 @@
+name: Progres
+
+# Actualizează lista de probleme-copil din issue-urile părinte listate în
+# scripts/progress-parents.json, după starea issue-urilor și a PR-urilor.
+on:
+  issues:
+    types: [opened, closed, reopened, edited, assigned, unassigned, labeled, unlabeled]
+  pull_request_target:
+    types: [opened, edited, reopened, closed, ready_for_review, converted_to_draft]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+
+concurrency:
+  group: progres
+  cancel-in-progress: false
+
+jobs:
+  lista:
+    name: Actualizează lista de progres
+    runs-on: ubuntu-latest
+    steps:
+      # pull_request_target rulează pe ramura de bază; nu executăm cod din PR.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Actualizează listele
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node scripts/update-progress.mjs

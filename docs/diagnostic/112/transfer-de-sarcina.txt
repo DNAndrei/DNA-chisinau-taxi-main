@@ -1,0 +1,24 @@
+
+C on viraj 70 km/h, volan fix; dupa 0.5s si 1.0s
+A stabil     g0 0.69 ax 0.1 F 8584/5641 dFz 4 teorie -38 h 0.71 | yaw 20 curb 100% beta -0.7 af 4.4 ar 2.1 v 70 | yaw 20 curb 100% beta -0.7 af 4.4 ar 2.1 v 70 maxb 1
+B ridic      g0 0.69 ax -1.2 F 9052/5206 dFz 472 teorie 454 h 0.71 | yaw 22 curb 115% beta -0.9 af 4.8 ar 2.5 v 68 | yaw 23 curb 121% beta -0.9 af 5.0 ar 2.6 v 66 maxb 1
+C usoara     g0 0.69 ax -3.7 F 10112/4346 dFz 1531 teorie 1397 h 0.71 | yaw 29 curb 159% beta -1.7 af 5.6 ar 4.0 v 64 | yaw 26 curb 157% beta -1.3 af 6.4 ar 3.5 v 58 maxb 2
+D moderata   g0 0.69 ax -4.3 F 10393/4119 dFz 1813 teorie 1625 h 0.71 | yaw 28 curb 155% beta -1.5 af 5.6 ar 3.7 v 63 | yaw 26 curb 166% beta -0.8 af 6.5 ar 3.2 v 55 maxb 2
+E puternica  g0 0.69 ax -4.5 F 10431/4080 dFz 1851 teorie 1694 h 0.71 | yaw 27 curb 151% beta -1.4 af 5.6 ar 3.6 v 63 | yaw 25 curb 161% beta -0.7 af 6.6 ar 3.0 v 55 maxb 2
+F urgenta    g0 0.69 ax -5.3 F 10863/3757 dFz 2283 teorie 1996 h 0.70 | yaw 27 curb 158% beta -1.4 af 6.1 ar 3.7 v 60 | yaw 27 curb 178% beta -0.2 af 6.5 ar 2.7 v 52 maxb 2
+
+D on viraj 70 km/h, volan fix; dupa 0.5s si 1.0s
+A stabil     g0 0.76 ax 0.1 F 8616/5615 dFz -38 teorie -21 h 0.71 | yaw 27 curb 117% beta -2.1 af 11.7 ar 4.1 v 65 | yaw 29 curb 128% beta -2.7 af 12.2 ar 4.9 v 65 maxb 4
+B ridic      g0 0.76 ax -1.9 F 9267/4998 dFz 613 teorie 718 h 0.71 | yaw 32 curb 144% beta -2.8 af 12.3 ar 5.4 v 63 | yaw 35 curb 167% beta -4.9 af 14.4 ar 7.8 v 58 maxb 5
+C usoara     g0 0.76 ax -3.7 F 10159/4287 dFz 1505 teorie 1419 h 0.71 | yaw 35 curb 167% beta -3.9 af 13.3 ar 6.9 v 59 | yaw 38 curb 209% beta -7.5 af 17.2 ar 11.2 v 51 maxb 8
+D moderata   g0 0.76 ax -4.7 F 10496/3984 dFz 1842 teorie 1795 h 0.71 | yaw 32 curb 155% beta -3.9 af 13.6 ar 6.6 v 58 | yaw 32 curb 188% beta -6.2 af 16.8 ar 9.5 v 48 maxb 6
+E puternica  g0 0.76 ax -5.9 F 10790/3656 dFz 2136 teorie 2225 h 0.70 | yaw 29 curb 144% beta -4.1 af 14.1 ar 6.7 v 57 | yaw 26 curb 161% beta -6.7 af 18.3 ar 9.5 v 45 maxb 7
+F urgenta    g0 0.76 ax -6.8 F 11244/3335 dFz 2590 teorie 2568 h 0.70 | yaw 27 curb 139% beta -5.1 af 15.4 ar 7.5 v 55 | yaw 21 curb 144% beta -7.6 af 20.4 ar 10.1 v 42 maxb 8
+
+D off viraj 70 km/h, volan fix; dupa 0.5s si 1.0s
+A stabil     g0 0.69 ax 0.2 F 8554/5678 dFz -27 teorie -91 h 0.71 | yaw 27 curb 131% beta -1.7 af 11.3 ar 3.7 v 66 | yaw 27 curb 131% beta -2.5 af 12.1 ar 4.5 v 66 maxb 3
+B ridic      g0 0.69 ax -1.9 F 9279/4989 dFz 698 teorie 719 h 0.71 | yaw 34 curb 172% beta -2.6 af 11.9 ar 5.3 v 63 | yaw 36 curb 192% beta -5.8 af 15.1 ar 8.7 v 59 maxb 6
+C usoara     g0 0.69 ax -3.8 F 10208/4264 dFz 1627 teorie 1432 h 0.71 | yaw 37 curb 197% beta -3.6 af 12.8 ar 6.7 v 60 | yaw 40 curb 245% beta -8.5 af 17.9 ar 12.2 v 52 maxb 8
+D moderata   g0 0.69 ax -4.8 F 10560/3951 dFz 1978 teorie 1811 h 0.71 | yaw 34 curb 185% beta -3.5 af 13.0 ar 6.4 v 59 | yaw 34 curb 223% beta -7.3 af 17.6 ar 10.7 v 49 maxb 7
+E puternica  g0 0.69 ax -5.9 F 10861/3624 dFz 2280 teorie 2238 h 0.70 | yaw 30 curb 168% beta -3.6 af 13.4 ar 6.2 v 57 | yaw 27 curb 185% beta -6.8 af 18.2 ar 9.7 v 46 maxb 7
+F urgenta    g0 0.69 ax -6.8 F 11277/3339 dFz 2695 teorie 2556 h 0.70 | yaw 28 curb 159% beta -4.1 af 14.4 ar 6.6 v 55 | yaw 23 curb 174% beta -7.1 af 19.5 ar 9.8 v 43 maxb 7
